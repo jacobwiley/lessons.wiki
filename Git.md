@@ -36,3 +36,6 @@ To checkout a repository for the first time
 
     git checkout "name_of_branch"
 
+To see the branches you have worked with:
+
+    git branch

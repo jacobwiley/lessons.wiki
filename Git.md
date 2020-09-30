@@ -1,5 +1,9 @@
 ## These are the commands you will use everyday
 
+To see what needs to happen next:
+
+   git status
+
 To make git aware of new files:
 
     git add "path/to/file"

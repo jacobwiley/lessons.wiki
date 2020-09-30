@@ -28,6 +28,10 @@ To push my change back up to the remote copy:
 
 ## Other git Commands
 
+To checkout and create a ne branch at the same time:
+
+    git checkout -b feature/fooooo
+
 To checkout a repository for the first time
 
     git checkout "name_of_branch"

@@ -2,7 +2,7 @@
 
 To see what needs to happen next:
 
-   git status
+    git status
 
 To make git aware of new files:
 

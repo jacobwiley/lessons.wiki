@@ -1,7 +1,9 @@
 To list that is in a directory (folder)
 
     ls 
+
 or
+
     dir
 
 To point to (open) a specific directory.

@@ -1,4 +1,4 @@
-These are the commands you will use everyday
+## These are the commands you will use everyday
 
 To make git aware of new files:
 
@@ -16,5 +16,19 @@ To push my change back up to the remote copy:
 
     git push
 
+## What is git for?
 
+1. It's a common place for storing shared code.
+
+2. It automatically merges differences between edited code copies.
+
+3. Let's you branch independent copies of a repository.
+
+## Branches
+
+## Other git Commands
+
+To checkout a repository for the first time
+
+    git checkout "name_of_branch"
 

@@ -20,6 +20,10 @@ To push my change back up to the remote copy:
 
     git push
 
+I like to combine the last 3 commands into 1 line:
+
+    git commit -am "This is my message" && git pull && git push
+
 ## What is git for?
 
 1. It's a common place for storing shared code.

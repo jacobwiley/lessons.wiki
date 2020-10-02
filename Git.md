@@ -32,22 +32,39 @@ To push my change back up to the remote copy:
 
 A **branch** is like a parallel universe copy of a directory.
 
-To checkout an existing branch
+To checkout an existing branch:
 
     git checkout feature/fooooo
 
-To checkout and create a new branch at the same time:
+To create a new branch and checkout that branch at the same time:
 
     git checkout -b feature/fooooo
 
 To checkout a repository for the first time
 
-    git clone https:///fooooooo
+    git clone https://github.com/jacobwiley/lessons.git
 
-To see the branches you have worked with:
+To see the branches you have worked with locally:
 
     git branch
 
-To see all the remote branches
+To see all the remote branches:
 
     git branch -r
+
+
+## Advanced Git Commands
+
+### Merging
+
+To merge branch **feature/beta** into branch **feature/alpha**:
+
+First, checkout the branch you want to put all the changes into:
+
+    git checkout feature/alpha
+
+Then stuff in all the changes from **feature/beta**
+
+    git merge feature/beta
+
+**feature/alpha** will now include all the changes from **feature/beta**.  **feature/beta** will be unchanged.  

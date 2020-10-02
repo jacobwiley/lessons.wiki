@@ -1,4 +1,4 @@
-## These are the commands you will use everyday
+## These are the Git commands you will use everyday
 
 To see what needs to happen next:
 

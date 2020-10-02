@@ -30,7 +30,9 @@ To push my change back up to the remote copy:
 
 ## Branches
 
-## Other git Commands
+## Working with Git Branches
+
+A **branch** is like a parallel universe copy of a directory.
 
 To checkout an existing branch
 
